@@ -90,3 +90,18 @@ The chatbot is designed to answer questions within the HR policy domain and reje
 ## 👨‍💻 Author
 
 Developed as a Generative AI and RAG-based project.
+
+## 🚀 Live Demo
+
+Try the deployed HR Policy RAG Assistant here:
+
+🔗 **Live App:** https://hr-policy-rag-assistant-lecjthcpfvnodamxttbu6k.streamlit.app/
+
+Ask questions about company HR policies and get answers with relevant document sources.
+
+## 🛠️ Future Improvements
+
+- Improve answer accuracy and retrieval performance.
+- Add support for more HR policy documents.
+- Enhance the chatbot interface and user experience.
+- Implement conversation history for better interactions.
